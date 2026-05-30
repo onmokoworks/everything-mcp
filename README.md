@@ -1,5 +1,7 @@
 # Everything MCP
 
+[日本語](./README.ja.md) | [English](./README.md)
+
 Read-only MCP server for [Everything](https://www.voidtools.com/) HTTP search on Windows.
 
 It talks to Everything's built-in HTTP server, requests JSON output, and returns file/folder paths, sizes, modification times, and simple summaries.
