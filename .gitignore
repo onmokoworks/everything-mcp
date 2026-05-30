@@ -1,0 +1,9 @@
+node_modules/
+dist/
+logs/
+exports/
+results/
+cache/
+work/*
+!work/.gitkeep
+*.log
